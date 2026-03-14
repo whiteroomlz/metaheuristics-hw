@@ -1,0 +1,19 @@
+[project]
+name = "cvrp-alns"
+version = "0.1.0"
+description = "Adaptive Large Neighborhood Search for Capacitated Vehicle Routing Problem"
+requires-python = ">=3.10"
+dependencies = [
+    "vrplib>=1.0.1",
+    "numpy>=1.24",
+    "plotly>=5.18",
+    "kaleido==0.2.1",
+    "pandas>=2.0",
+    "jupyter>=1.0",
+    "tqdm>=4.66",
+    "rootutils",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
